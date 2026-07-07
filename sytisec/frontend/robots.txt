@@ -1,0 +1,10 @@
+# Sytisec — intentionally closed to crawling.
+# This site is not to be indexed, cached, or surfaced via search
+# engines (Google/Bing dorking, cache:, site:, filetype: etc.).
+# The authoritative block is the X-Robots-Tag HTTP header set at
+# the reverse proxy (see README.md hardening checklist) plus the
+# <meta name="robots" ...> tag in index.html — this file is a third,
+# redundant layer for crawlers that respect it.
+
+User-agent: *
+Disallow: /

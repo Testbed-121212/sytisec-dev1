@@ -1,0 +1,27 @@
+{
+  "name": "sytisec-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sytisec Private Limited — hardened API backend (contact & feedback intake). Deployed independently from the frontend.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "audit": "npm audit --production"
+  },
+  "dependencies": {
+    "express": "4.19.2",
+    "helmet": "7.1.0",
+    "cors": "2.8.5",
+    "cookie-parser": "1.4.6",
+    "express-rate-limit": "7.2.0",
+    "express-validator": "7.1.0",
+    "sanitize-html": "2.13.0",
+    "nodemailer": "6.9.13",
+    "dotenv": "16.4.5",
+    "uuid": "9.0.1",
+    "winston": "3.13.0"
+  }
+}

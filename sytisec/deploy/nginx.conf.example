@@ -1,0 +1,80 @@
+# =============================================================
+# Sytisec — example Nginx reverse-proxy config
+# -------------------------------------------------------------
+# This is the AUTHORITATIVE layer for anti-dorking and several
+# security headers. The application-layer controls in
+# backend/middleware/ and the <meta> tags in frontend/index.html
+# are defense in depth — they do not replace this file.
+#
+# Copy this to your real server block, fill in your domain and
+# certificate paths, then reload Nginx. Do not serve either
+# service without TLS in front of it.
+# =============================================================
+
+server {
+    listen 443 ssl http2;
+    server_name your-domain.example;
+
+    ssl_certificate     /etc/letsencrypt/live/your-domain.example/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/your-domain.example/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    # ---- Anti-indexing / anti-dorking (authoritative layer) ----
+    # Applies even to bots that never parse HTML <meta> tags.
+    add_header X-Robots-Tag "noindex, nofollow, noarchive, nosnippet" always;
+
+    # ---- Baseline hardening headers ----
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()" always;
+    add_header Strict-Transport-Security "max-age=63072000; includeSubDomains; preload" always;
+
+    # ---- No directory listing, anywhere ----
+    autoindex off;
+
+    root /var/www/sytisec/frontend;
+    index index.html;
+
+    # ---- Deny classic dork/scan targets outright, before they ever
+    #      reach the app or the filesystem lookup for a real file ----
+    location ~* (\.env(\..*)?|\.git|\.svn|\.htpasswd|\.htaccess|wp-login\.php|wp-admin|wp-config|xmlrpc\.php|phpmyadmin|\.aws/credentials|id_rsa|docker-compose\.ya?ml|composer\.(json|lock)|\.DS_Store|\.bak$|\.old$|\.orig$|\.swp$)$ {
+        deny all;
+        return 404;
+    }
+
+    # ---- Never serve dotfiles ----
+    location ~ /\. {
+        deny all;
+        return 404;
+    }
+
+    # ---- Never serve backup/archive artifacts that may get dropped
+    #      into the doc root by accident during deploys ----
+    location ~* \.(zip|tar|tar\.gz|sql|bak|old|log)$ {
+        deny all;
+        return 404;
+    }
+
+    # ---- Static frontend ----
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    # ---- Backend API, same-origin path so the browser never needs
+    #      a separate public hostname for it ----
+    location /api/ {
+        proxy_pass http://127.0.0.1:4000/api/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+# ---- Plain HTTP: redirect everything to HTTPS, nothing served here ----
+server {
+    listen 80;
+    server_name your-domain.example;
+    return 301 https://$host$request_uri;
+}

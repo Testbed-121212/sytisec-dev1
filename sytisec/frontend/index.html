@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sytisec Private Limited — Sync till Secured</title>
+<meta name="description" content="Sytisec Private Limited — VAPT (application, mobile, network &amp; LLM security testing) and digital forensics (OS, mobile, hard drive forensics &amp; data recovery), plus cybersecurity training for colleges, universities and companies.">
+
+
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+
+
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' https://cdnjs.cloudflare.com;
+  style-src 'self' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com;
+  img-src 'self' data:;
+  connect-src 'self' https://api.sytisec.com;
+  frame-ancestors 'none';
+  base-uri 'self';
+  form-action 'self';
+  object-src 'none';
+  upgrade-insecure-requests;
+">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scan-bg" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<div id="preloader" role="status" aria-live="polite">
+  <div class="handshake">
+    <div class="brand-mark"><span class="dot"></span> SYTISEC</div>
+    <div class="handshake-log" id="handshakeLog"></div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<a href="#" id="trapLink" class="trap-link" tabindex="-1" aria-hidden="true" rel="nofollow noindex" draggable="false">Admin panel</a>
+
+<nav class="rail" aria-label="Section navigation">
+  <div class="rail-top">
+    <img class="rail-logo" src="assets/mark.png" alt="Sytisec" width="34" height="34">
+  </div>
+  <div class="rail-dots" id="railDots">
+    <a href="#hero" class="rail-dot is-active" data-label="Top"></a>
+    <a href="#about" class="rail-dot" data-label="About"></a>
+    <a href="#why" class="rail-dot" data-label="Why Sytisec"></a>
+    <a href="#vapt" class="rail-dot" data-label="VAPT"></a>
+    <a href="#forensics" class="rail-dot" data-label="Forensics"></a>
+    <a href="#programs" class="rail-dot" data-label="Training path"></a>
+    <a href="#audience" class="rail-dot" data-label="Who we train"></a>
+    <a href="#books" class="rail-dot" data-label="Guide books"></a>
+    <a href="#directors" class="rail-dot" data-label="Directors"></a>
+    <a href="#contact" class="rail-dot" data-label="Contact"></a>
+  </div>
+  <div class="rail-bottom">
+    <span style="font-family:var(--font-mono); font-size:.6rem; color:var(--slate-dim); writing-mode:vertical-rl;">EST. INDIA</span>
+  </div>
+</nav>
+
+<div class="topbar">
+  <a href="#hero" class="site-brand" aria-label="Sytisec — home">
+    <img class="site-logo" src="assets/logo.png" alt="Sytisec" width="180" height="74" decoding="async" fetchpriority="high">
+  </a>
+  <nav class="topbar-nav" aria-label="Primary">
+    <a href="#vapt">VAPT</a>
+    <a href="#forensics">Forensics</a>
+    <a href="#programs">Training</a>
+    <a href="#directors">Leadership</a>
+    <a href="#contact" class="topbar-nav-cta">Request a briefing</a>
+  </nav>
+  <div class="status-chip"><span class="pulse"></span> <span>Channel secured · TLS</span></div>
+</div>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="section hero" id="hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">VAPT &middot; Digital forensics &middot; Security training</p>
+        <h1>Security is not a slide deck.<br>It's a <span class="accent">synchronized</span> response.</h1>
+        <p class="lede">While others hand you a report, we hand you a fixed vulnerability, a recovered drive, or a team that's already rehearsed the breach. Sytisec runs offensive-security and forensics engagements on real environments, and trains colleges, universities and companies to act — not just react. No resellers, no generic scanner print-outs — every engagement is run by the practitioners who build our own training ranges.</p>
+        <div class="cta-row">
+          <a href="#vapt" class="btn btn-primary">See our services</a>
+          <a href="#contact" class="btn btn-ghost">Request a briefing</a>
+        </div>
+        <div class="unit-strip" aria-label="Business units">
+          <a href="#vapt" class="unit-chip unit-chip--amber">VAPT</a>
+          <a href="#forensics" class="unit-chip unit-chip--cyan">Forensics</a>
+          <a href="#programs" class="unit-chip">Training &amp; simulation</a>
+        </div>
+        <div class="slogan-tag"><span class="rule"></span> <span>Sync till Secured</span></div>
+      </div>
+
+      <div class="scope reveal" aria-hidden="true">
+        <div class="scope-head">
+          <span>CH.01 · HANDSHAKE</span>
+          <span class="state" id="scopeState">NEGOTIATING…</span>
+        </div>
+        <svg viewBox="0 0 400 260" preserveAspectRatio="none">
+          <path class="scope-trace" id="scopeTrace" d="M0,130 L400,130"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Who we are</p>
+        <h2>Attackers don't wait for a workshop. Neither do we.</h2>
+      </div>
+      <div class="reveal">
+        <p class="about-body">Sytisec runs two professional service units — <a href="#vapt">VAPT</a> and <a href="#forensics">Forensics</a> — alongside a full training arm: awareness programs, structured curriculum for universities, guided simulations, and field guide books written the way practitioners actually learn, by doing. Every engagement and every program is built around one idea: knowledge that isn't rehearsed — or tested — under pressure doesn't hold under pressure.</p>
+        <div class="stat-row">
+          <div class="stat"><div class="num">2</div><div class="lbl">Professional service units</div></div>
+          <div class="stat"><div class="num">3</div><div class="lbl">Founding directors</div></div>
+          <div class="stat"><div class="num">B1</div><div class="lbl">Base-level VAPT &amp; SOC labs</div></div>
+          <div class="stat"><div class="num">24/7</div><div class="lbl">Simulation availability</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY SYTISEC (competitive positioning) ================= -->
+  <section class="section" id="why">
+    <p class="eyebrow">Why Sytisec</p>
+    <h2>Built to outperform the generic security vendor.</h2>
+    <p class="why-lede">Most of the market sells one of two things: a compliance checkbox from a reseller reading off a scanner report, or a slow, oversized consultancy that treats your engagement like a line item. Sytisec is built to be neither.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num">01</div>
+        <h3>Practitioners, not resellers</h3>
+        <p>Every engagement is run by the same analysts who build our internal training ranges — not subcontracted, not templated. You get findings that reflect how your systems actually behave under real attack conditions, not a generic scanner printout with a logo on it.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">02</div>
+        <h3>Findings you can act on same day</h3>
+        <p>Every report ships with a reproducible proof-of-concept and a prioritized remediation path — not a 200-page PDF your team has to reverse-engineer before anyone can start fixing anything.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">03</div>
+        <h3>One partner across the full lifecycle</h3>
+        <p>Offensive testing, post-incident forensics, and staff training run under one standard instead of three disconnected vendors — so your security posture doesn't have gaps at the handoffs between them.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num">04</div>
+        <h3>Engineered, not templated, security</h3>
+        <p>Our own platform runs the anti-dorking, encryption-at-rest, and abuse-detection controls documented in this site's own README — we hold ourselves to the standard we sell.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VAPT BUSINESS UNIT ================= -->
+  <section class="section bu-section bu-amber" id="vapt">
+    <div class="bu-head">
+      <div class="bu-head-text">
+        <p class="eyebrow">Business unit · Offensive security</p>
+        <h2>We get in first, so no one else does.</h2>
+        <p class="bu-lede">Real engagements against production and pre-production environments — run by the same practitioners who design our training ranges, reporting findings to your team, not a template.</p>
+      </div>
+      <div class="bu-badge" aria-hidden="true">
+        <span>CH.02 · VAPT</span>
+        <span class="bu-badge-state">PROBING…</span>
+      </div>
+    </div>
+    <div class="bu-grid">
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 9l-4 3 4 3"/><path d="M16 9l4 3-4 3"/><path d="M13.5 6.5l-3 11"/></svg>
+        <h3>Application security</h3>
+        <p>Manual and tool-assisted testing of web applications against OWASP-class vulnerabilities — auth flaws, injection, business-logic abuse — with a reproducible proof-of-concept behind every finding.</p>
+        <span class="bu-tag">Web &amp; API</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
+        <h3>Mobile application security</h3>
+        <p>Static and dynamic testing of Android and iOS apps — insecure storage, weak transport security, reverse-engineering resistance, and platform-specific misconfigurations.</p>
+        <span class="bu-tag">Android &middot; iOS</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="5" cy="6" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M6.8 8L11 15.5M17.2 8L13 15.5"/></svg>
+        <h3>Network penetration testing</h3>
+        <p>Internal and external network assessments — perimeter, segmentation, Active Directory attack paths — scoped to your real infrastructure, not a generic checklist.</p>
+        <span class="bu-tag">Internal &middot; External</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3"/></svg>
+        <h3>LLM security testing</h3>
+        <p>Adversarial testing for AI-integrated products: prompt injection, data exfiltration through model output, jailbreak resistance, and unsafe tool-calling paths.</p>
+        <span class="bu-tag">AI &amp; LLM systems</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FORENSICS BUSINESS UNIT ================= -->
+  <section class="section bu-section bu-cyan" id="forensics">
+    <div class="bu-head">
+      <div class="bu-head-text">
+        <p class="eyebrow">Business unit · Digital forensics</p>
+        <h2>When it's already happened, evidence still has to hold up.</h2>
+        <p class="bu-lede">Post-incident investigation and data recovery run with chain-of-custody discipline — built for findings that stand up in an internal review, a client audit, or a courtroom.</p>
+      </div>
+      <div class="bu-badge" aria-hidden="true">
+        <span>CH.03 · FORENSICS</span>
+        <span class="bu-badge-state locked">LOCKED</span>
+      </div>
+    </div>
+    <div class="bu-grid">
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="4.5" width="19" height="12" rx="1.5"/><path d="M8 21h8M12 16.5V21"/></svg>
+        <h3>OS forensics — Windows &amp; Linux</h3>
+        <p>Full disk and memory forensics on Windows and Linux systems — timeline reconstruction, artifact recovery, and intrusion analysis with documented chain of custody.</p>
+        <span class="bu-tag">Windows &middot; Linux</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="2.5" width="10" height="19" rx="2"/><circle cx="15.5" cy="15" r="3"/><path d="M17.7 17.2L19.5 19"/></svg>
+        <h3>Mobile forensics</h3>
+        <p>Extraction and analysis of Android and iOS devices — call logs, messages, app data and deleted-content recovery — using forensically sound acquisition methods.</p>
+        <span class="bu-tag">Android &middot; iOS</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+        <h3>Hard drive forensics</h3>
+        <p>Physical and logical examination of hard drives and storage media, including damaged or tampered devices, for evidence recovery and incident reconstruction.</p>
+        <span class="bu-tag">HDD &middot; SSD</span>
+      </div>
+      <div class="bu-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12a8 8 0 0 1 14-5.3L20 8"/><path d="M20 4v4h-4"/><path d="M20 12a8 8 0 0 1-14 5.3L4 16"/><path d="M4 20v-4h4"/></svg>
+        <h3>Data recovery</h3>
+        <p>Recovery of lost, deleted or corrupted data from failed drives, accidental deletion and formatted media, handled with a clean, controlled process end to end.</p>
+        <span class="bu-tag">Recovery service</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMS (real sequence) ================= -->
+  <section class="section" id="programs">
+    <p class="eyebrow">The training path</p>
+    <h2>One route, five checkpoints.</h2>
+    <div class="program-path">
+      <div class="program-row reveal">
+        <div class="program-idx"><span class="node"></span>01</div>
+        <div class="program-body">
+          <h3>Awareness programs</h3>
+          <p>Attack-pattern briefings for non-technical staff and students — phishing, social engineering, credential hygiene — built around real, current attack cases.</p>
+          <span class="program-tag">Colleges · Companies</span>
+        </div>
+      </div>
+      <div class="program-row reveal">
+        <div class="program-idx"><span class="node"></span>02</div>
+        <div class="program-body">
+          <h3>Foundation training</h3>
+          <p>Core security concepts taught against live, disposable lab environments rather than static slides — so the first mistake happens in a lab, not in production.</p>
+          <span class="program-tag">Universities</span>
+        </div>
+      </div>
+      <div class="program-row reveal">
+        <div class="program-idx"><span class="node"></span>03</div>
+        <div class="program-body">
+          <h3>VAPT simulation (base level)</h3>
+          <p>Guided vulnerability assessment &amp; penetration testing on a contained simulated range, with clear checkpoints and reasoning explained at each step.</p>
+          <span class="program-tag">Guided range</span>
+        </div>
+      </div>
+      <div class="program-row reveal">
+        <div class="program-idx"><span class="node"></span>04</div>
+        <div class="program-body">
+          <h3>SOC simulation (base level)</h3>
+          <p>Live monitoring, triage and incident-response drills that mirror an entry-level Security Operations Center shift, alerts included.</p>
+          <span class="program-tag">Live drills</span>
+        </div>
+      </div>
+      <div class="program-row reveal">
+        <div class="program-idx"><span class="node"></span>05</div>
+        <div class="program-body">
+          <h3>Curriculum &amp; guide books</h3>
+          <p>Full curriculum design for university cybersecurity programs, paired with structured, example-driven field guide books for independent study.</p>
+          <span class="program-tag">Universities</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AUDIENCE ================= -->
+  <section class="section" id="audience">
+    <p class="eyebrow">Who we train</p>
+    <h2>Three audiences, one standard.</h2>
+    <div class="card-grid">
+      <div class="audience-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5"/></svg>
+        <h3>Colleges</h3>
+        <p>Awareness programs and entry-level simulation, built to fit inside an existing academic calendar.</p>
+      </div>
+      <div class="audience-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-6h6v6"/></svg>
+        <h3>Universities</h3>
+        <p>Full curriculum design, instructor support, and guide books for standing cybersecurity courses.</p>
+      </div>
+      <div class="audience-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21h18"/><path d="M6 21V9l6-4 6 4v12"/><path d="M10 21v-5h4v5"/></svg>
+        <h3>Companies</h3>
+        <p>Staff awareness training plus base-level VAPT and SOC simulation for teams building their first response muscle.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GUIDE BOOKS ================= -->
+  <section class="section" id="books">
+    <p class="eyebrow">Field manuals</p>
+    <h2>Written to be used, not shelved.</h2>
+    <p style="color:var(--slate); max-width:640px; margin-top:14px;">Our guide books follow the same structured, example-driven format readers already know from hands-on technical publishing — short chapters, working examples, checkpoints — built for self-paced study alongside our training programs.</p>
+    <div class="book-row">
+      <div class="book reveal"><div><div class="k">VOL. 01</div><h4>Awareness &amp; Social Engineering Field Guide</h4></div><div class="lvl">Level: Foundation</div></div>
+      <div class="book reveal"><div><div class="k">VOL. 02</div><h4>VAPT Base-Level Playbook</h4></div><div class="lvl">Level: Guided range</div></div>
+      <div class="book reveal"><div><div class="k">VOL. 03</div><h4>SOC Simulation Handbook</h4></div><div class="lvl">Level: Live drills</div></div>
+      <div class="book reveal"><div><div class="k">VOL. 04</div><h4>Curriculum Design Companion</h4></div><div class="lvl">Level: Instructor</div></div>
+    </div>
+  </section>
+
+  <!-- ================= DIRECTORS ================= -->
+  <section class="section" id="directors">
+    <p class="eyebrow">Leadership</p>
+    <h2>The people behind Sytisec.</h2>
+    <div class="director-grid">
+      <div class="director-card reveal">
+        <div class="director-photo"><img src="assets/directors/lijo-jose.jpg" alt="Portrait of Lijo Jose" loading="lazy" width="1000" height="1250"></div>
+        <div class="director-scrim">
+          <div class="director-info">
+            <div class="d-tag">Director · 01</div>
+            <h3>Lijo Jose</h3>
+            <div class="role">Managing Director, CEO</div>
+            <p class="bio">CEH, CHFI, PMPA, CEI</p>
+          </div>
+        </div>
+      </div>
+      <div class="director-card reveal">
+        <div class="director-photo"><img src="assets/directors/kishor-kumar.jpg" alt="Portrait of Kishor Kumar J" loading="lazy" width="1000" height="1250"></div>
+        <div class="director-scrim">
+          <div class="director-info">
+            <div class="d-tag">Director · 02</div>
+            <h3>Kishor Kumar J</h3>
+            <div class="role">Director, COO</div>
+            <p class="bio">CEH, AWS security, RHEL, CEI</p>
+          </div>
+        </div>
+      </div>
+      <div class="director-card reveal">
+        <div class="director-photo"><img src="assets/directors/rakesh-gupta.jpg" alt="Portrait of Rakesh Gupta K" loading="lazy" width="1000" height="1250"></div>
+        <div class="director-scrim">
+          <div class="director-info">
+            <div class="d-tag">Director · 03</div>
+            <h3>Rakesh Gupta K</h3>
+            <div class="role">Director, Tech Lead</div>
+            <p class="bio">CEH</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT / FEEDBACK ================= -->
+  <section class="section" id="contact">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Talk to us securely.</h2>
+        <p style="color:var(--slate); margin-top:16px; max-width:420px;">Every message is encrypted before it's stored, and delivered over an encrypted channel. We never publish or expose our inbound address in this page's source.</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="cf-name">Full name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="120">
+        </div>
+        <div class="field">
+          <label for="cf-email">Email address</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="180">
+        </div>
+        <div class="field">
+          <label for="cf-org">Organization (optional)</label>
+          <input id="cf-org" name="organization" type="text" maxlength="160">
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" required minlength="10" maxlength="4000"></textarea>
+        </div>
+        <div class="field">
+          <label>How helpful was this page? (feedback)</label>
+          <div class="rating-row" role="radiogroup" aria-label="Feedback rating">
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1">1</label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2">2</label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3">3</label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4">4</label>
+            <input type="radio" name="rating" id="r5" value="5"><label for="r5">5</label>
+          </div>
+        </div>
+
+        <!-- Honeypot: hidden from humans, visible to naive bots. Never rendered, never styled visible. -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="cf-website">Website</label>
+          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <!-- CSRF token, populated by JS from the backend's /api/csrf-token endpoint -->
+        <input type="hidden" name="csrfToken" id="cf-csrf" value="">
+
+        <button type="submit" class="btn btn-primary" id="cf-submit">Send securely</button>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-brand">© <span id="year"></span> Sytisec Private Limited — <span>Sync till Secured</span></div>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="#vapt">VAPT</a>
+    <a href="#forensics">Forensics</a>
+    <a href="#programs">Training</a>
+    <a href="#books">Guide books</a>
+    <a href="#directors">Leadership</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
